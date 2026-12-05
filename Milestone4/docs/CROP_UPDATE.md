@@ -1,5 +1,0 @@
-# Image crop editor
-
-Profile photo, profile cover and workspace background uploads now open a local crop dialog. Drag the image, use the zoom slider or mouse wheel, preview the selection, and apply or cancel. Arrow keys reposition the focused crop canvas; Escape cancels. Output sizes are 512×512, 1600×360 and 1920×1080 respectively. The avatar is displayed as a circle. The workspace background fits without additional cropping, so white margins can appear when screen proportions differ. Only the selected JPEG crop is uploaded; the original remains on the user's device. Existing upload size limits and per-account storage remain unchanged. Select the original image again to choose a new crop.
-
-The AI runtime, Docker configuration, database schema, and model cache are unchanged. To update an already-running deployment, extract the four updated static files into the existing project folder and copy them into the running container with `docker cp`. No restart is necessary. Future Docker builds will include those files from the host project folder.
