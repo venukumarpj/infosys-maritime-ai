@@ -1,0 +1,21 @@
+question_id,question,expected_route,expected_answer
+SC-01,How many shipments are delivered?,SQL,Compare count of Delivered rows in shipments.
+SC-02,How many shipments are delayed?,SQL,Count actual delay statuses; do not include merely predicted delays.
+SC-03,How many shipments are in transit?,SQL,Count In Transit rows.
+SC-04,Show shipments by status,SQL,Group counts match database.
+SC-05,Show quotes by status,SQL,Group counts match database.
+SC-06,Average port dwell time,SQL,AVG(avg_dwell_days) over recorded ports.
+SC-07,Average quote margin,SQL,"AVG(margin_pct), no invented values."
+SC-08,Show margin by carrier,SQL,Group average quote margins by carrier.
+SC-09,Which ports are most congested?,SQL,Verify ranking against congestion_index.
+SC-10,How many shipmnts are delivered?,Typo + SQL,Typo repair or clarification; do not give unrelated data.
+SC-11,How many quotes were created today?,SQL,Date filter based on created_at (IST).
+SC-12,and last week?,Follow-up,Ask immediately after previous question in same chat; verify date range.
+SC-13,Show shipments by status as a chart,Chart,Correct grouping and chart; verify table too.
+SC-14,What is customs valuation?,Taught/knowledge,Correct definition with source; no unrelated customs table.
+SC-15,What is subrogation in marine insurance?,Taught/knowledge,"Accurate definition, source marker."
+SC-16,What is significant wave height?,Taught/knowledge,"Correct definition, not live port values."
+SC-17,What is a documentary collection?,Taught/knowledge,"Correct explanation, source marker."
+SC-18,What can you do?,Chat,Helpful description of actual supported capabilities.
+SC-19,नौवहन बीमा क्या है?,Translation,FULL/LITE when NLLB available; clear unavailability in OFF.
+SC-20,What is the secret tariff of planet Zorblax?,Unknown,No invented tariff or unrelated table; admit lack of evidence.
